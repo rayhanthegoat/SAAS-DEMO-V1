@@ -1,0 +1,1 @@
+/** @type {import('tailwindcss').Config} */ export default {content:["./index.html","./src/**/*.{js,ts,jsx,tsx}"],theme:{extend:{colors:{navy:"#0b1d3a",blue:"#2459c4",gold:"#d8b56d"},fontFamily:{sans:["DM Sans","sans-serif"],display:["Manrope","sans-serif"]}}},plugins:[]};
